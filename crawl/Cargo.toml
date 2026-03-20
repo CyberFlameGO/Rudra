@@ -37,6 +37,6 @@ semver = { version = "0.10", features = ["serde"] }
 structopt = "0.3.18"
 # Updating syn panics the traversal
 syn = { version = "=1.0.14", default-features = false, features = ["full", "parsing", "visit"] }
-tar = "0.4.29"
+tar = "0.4.45"
 thiserror = "1.0"
 tokei = "10.1.2"
